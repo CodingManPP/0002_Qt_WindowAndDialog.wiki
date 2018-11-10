@@ -20,7 +20,7 @@
     accept();
 }`
 
-##main.cpp
+## main.cpp
 `int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
