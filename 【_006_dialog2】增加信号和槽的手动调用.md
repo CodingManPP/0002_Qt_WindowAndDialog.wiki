@@ -6,16 +6,16 @@
   * 参数2：发射的信号
   * 参数3：接收信号的对象
   * 参数4：要执行的槽
-`MyWidget::MyWidget(QWidget *parent) :
+MyWidget::MyWidget(QWidget *parent) :
     QWidget(parent),
     ui(new Ui::MyWidget)
 {
     ui->setupUi(this);
     connect(ui->showChildButton,&QPushButton::clicked,this,&MyWidget::showChildDialog);
-}`
+}
 
 -------------------------
 # 声明槽,此处自定义了一个槽，一般使用slots关键字修饰
-`public slots:
+public slots:
     void showChildDialog();
-};`
+};
