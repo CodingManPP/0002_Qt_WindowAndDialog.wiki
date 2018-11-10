@@ -1,6 +1,4 @@
 # 输入对话框
-void MyWidget::on_pushButton_4_clicked()
-{
     bool ok;
 # 【4-1】获取字符串
     /**
